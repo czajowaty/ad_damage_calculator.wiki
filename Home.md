@@ -2,6 +2,10 @@
 * [v0.1](binaries/AzureDreamsDamageCalculator_v0.1.zip)\
 Initial version.
 
+# Requirements
+
+* .NET 4.5 (comes by default with Windows 10)
+
 # Credits
 
 Statistics and damage formulas taken from guides prepared by **pro_grammar**:
