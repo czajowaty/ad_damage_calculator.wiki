@@ -1,4 +1,10 @@
 # Releases
+* [v0.2](binaries/AzureDreamsDamageCalculator_v0.2.zip)\
+Made it much faster!\
+Added spells damage calculation.\
+Stats calculation is based on level.\
+UI is easier to operate with fewer "clicks" required.
+
 * [v0.1](binaries/AzureDreamsDamageCalculator_v0.1.zip)\
 Initial version.
 
