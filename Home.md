@@ -1,4 +1,9 @@
 # Releases
+* [v0.3](binaries/AzureDreamsDamageCalculator_v0.3.zip)\
+Added possibility for familiar to have two spells.
+Added tracking for spell balls.
+Added information about eggs on given floor.
+
 * [v0.2](binaries/AzureDreamsDamageCalculator_v0.2.zip)\
 Made it much faster!\
 Added spells damage calculation.\
