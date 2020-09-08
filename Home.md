@@ -1,4 +1,10 @@
 # Releases
+* [v0.4](binaries/AzureDreamsDamageCalculator_v0.4.zip)\
+Fixed crash when selecting familiar type that did not have native spell.\
+Added possibility for familiar to have multiple talents.\
+Capped Koh's spell level at lvl 99.\
+Added Forth, Heal, Grave and Poison as possible familiar spells.
+
 * [v0.3](binaries/AzureDreamsDamageCalculator_v0.3.zip)\
 Added possibility for familiar to have two spells.
 Added tracking for spell balls.
