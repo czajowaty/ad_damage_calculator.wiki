@@ -1,4 +1,9 @@
 # Releases
+* [v0.5](binaries/AzureDreamsDamageCalculator_v0.5.zip)\
+Added all spells.\
+Added spells to every monster (either innate or dormant).\
+Added display of mixture magic type.
+
 * [v0.4](binaries/AzureDreamsDamageCalculator_v0.4.zip)\
 Fixed crash when selecting familiar type that did not have native spell.\
 Added possibility for familiar to have multiple talents.\
