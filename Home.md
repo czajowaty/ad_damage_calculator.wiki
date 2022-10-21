@@ -1,4 +1,8 @@
 # Releases
+* [v0.6](binaries/AzureDreamsDamageCalculator_v0.6.zip)\
+Added "2nd tower" mode.\
+Proper assignment of weapon for monsters.
+
 * [v0.5](binaries/AzureDreamsDamageCalculator_v0.5.zip)\
 Added all spells.\
 Added spells to every monster (either innate or dormant).\
